@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri&family=Hind+Siliguri:wght@400;500;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-mist: #f2f7f5;
+  --color-ink: #12302b;
+  --color-teal: #0f4c43;
+  --color-gold: #c8962e;
+  --color-line: #cfe0da;
+  --font-sans: "Hind Siliguri", system-ui, sans-serif;
+  --font-arabic: "Amiri", serif;
+}
+
+body { background: var(--color-mist); color: var(--color-ink); font-family: var(--font-sans); }
+button { cursor: pointer; }
+.btn { border: 1px solid var(--color-line); border-radius: 999px; padding: 0.35rem 0.9rem; background: white; }
+.btn:hover { border-color: var(--color-teal); }
+.field { border: 1px solid var(--color-line); border-radius: 10px; padding: 0.65rem 0.9rem; background: white; color: var(--color-ink); width: 100%; }
